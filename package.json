@@ -1,6 +1,6 @@
 {
   "name": "fastify-apache-logs",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "Keep the logs of a Fastify server in daily and weekly gzipped files: the requests as Apache writes them, and what the service logs with pino",
   "keywords": [
     "access-log",
